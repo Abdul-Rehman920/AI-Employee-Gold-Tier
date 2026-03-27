@@ -1,0 +1,24 @@
+# Python-generated files
+whatsapp_session/
+linkedin_session/
+credentials.json
+gmail_token.json
+gmail_processed.json
+client_secret_*.json
+whatsapp_processed.json
+client_secret_812546622423-du6enov7q8nhct2mopn5qkmm9c0o1157.apps.googleusercontent.com.json
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+Logs/
+Done/
+Needs_Action/
+Pending_Approval/
+Approved/
+Rejected/
+*.egg-info
+
+# Virtual environments
+.venv
