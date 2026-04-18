@@ -7,6 +7,10 @@ gmail_processed.json
 client_secret_*.json
 whatsapp_processed.json
 client_secret_812546622423-du6enov7q8nhct2mopn5qkmm9c0o1157.apps.googleusercontent.com.json
+.env
+Briefings/
+Social_Posts/
+ralph_state.json
 __pycache__/
 *.py[oc]
 build/
@@ -19,6 +23,8 @@ Pending_Approval/
 Approved/
 Rejected/
 *.egg-info
+Social_Posts/
+Watchers/
 
 # Virtual environments
 .venv

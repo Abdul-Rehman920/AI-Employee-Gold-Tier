@@ -1,8 +1,8 @@
 ---
-pending_approvals: 0
-last_updated: 2026-03-27 21:17:14
-status: ALL CLEAR 🟢
+last_updated: 2026-04-18 21:42:38
+status: NEEDS ATTENTION 🔴 (1 pending)
 pending_tasks: 0
+pending_approvals: 1
 ---
 
 # AI Employee Dashboard — Silver Tier

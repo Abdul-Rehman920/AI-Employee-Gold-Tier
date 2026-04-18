@@ -1,60 +1,54 @@
-# AI Employee — Silver Tier
+# AI Employee — Gold Tier 🥇
 
-## What is this?
-An autonomous AI Employee that monitors Gmail, WhatsApp, 
-auto-posts on LinkedIn, and processes files — all with 
-human approval for sensitive actions.
+## Features
+- 📁 File System Monitoring
+- 📧 Gmail Monitoring  
+- 💬 WhatsApp Monitoring
+- 📘 Facebook Auto-Post
+- 📸 Instagram Auto-Post
+- 🐦 Twitter/X Auto-Post
+- 📊 Weekly CEO Briefing
+- 🔄 Ralph Wiggum Autonomous Loop
+- ✅ Human-in-the-Loop Approval System
 
-## Setup (One Time Only)
+## Setup
 
 ### 1. Install dependencies:
-uv add watchdog google-auth google-auth-oauthlib google-api-python-client playwright
+uv add watchdog google-auth google-auth-oauthlib google-api-python-client playwright tweepy requests facebook-sdk python-dotenv
 uv run playwright install chromium
 
-### 2. Add credentials.json to project folder
-(Download from Google Cloud Console)
+### 2. Add credentials:
+- credentials.json → Gmail OAuth
+- .env → Social media tokens
 
-### 3. First run Gmail (will open browser for login):
-uv run gmail_watcher.py
+### 3. First time setup:
+uv run gmail_watcher.py   # Login to Gmail
+uv run whatsapp_watcher.py  # Scan QR code
 
-### 4. First run WhatsApp (scan QR code):
-uv run whatsapp_watcher.py
+## How to Run (7 Terminals)
 
-## How to Run (5 Terminals)
+Terminal 1: uv run filesystem_watcher.py
+Terminal 2: uv run gmail_watcher.py
+Terminal 3: uv run whatsapp_watcher.py
+Terminal 4: uv run orchestrator.py
+Terminal 5: uv run approval_watcher.py
+Terminal 6: uv run facebook_instagram_poster.py
+Terminal 7: uv run twitter_poster.py
 
-### Terminal 1 — File Watcher:
-uv run filesystem_watcher.py
+## CEO Briefing (runs automatically Sunday 9 PM)
+uv run ceo_briefing.py
 
-### Terminal 2 — Gmail Watcher:
-uv run gmail_watcher.py
+## Ralph Loop (autonomous task)
+uv run ralph_loop.py "your task here"
+uv run ralph_loop.py "test" --demo
 
-### Terminal 3 — WhatsApp Watcher:
-uv run whatsapp_watcher.py
+## Social Media Posting
+1. Add post content to Social_Posts/Pending/ folder
+2. Script creates approval file
+3. Move to Approved/ folder
+4. Script posts automatically
 
-### Terminal 4 — Orchestrator:
-uv run orchestrator.py
-
-### Terminal 5 — Approval Watcher:
-uv run approval_watcher.py
-
-## How Approvals Work
-1. AI detects something needing action
-2. File appears in Pending_Approval/ folder
-3. YOU review the file in VS Code
-4. Move file to Approved/ → AI takes action
-5. Move file to Rejected/ → AI cancels action
-
-## Folder Structure
-- Inbox/              → Drop files here
-- Needs_Action/       → Pending AI tasks
-- Pending_Approval/   → YOUR approval needed here ⚠️
-- Approved/           → Move files here to approve
-- Rejected/           → Move files here to reject
-- Plans/              → AI planning files
-- Done/               → Completed tasks
-- Logs/               → Daily activity logs
-- whatsapp_session/   → WhatsApp login session
-- linkedin_session/   → LinkedIn login session
-
-## View Dashboard
-Open Dashboard.md in VS Code
+## Approval System
+Pending_Approval/ → review here
+Approved/ → move here to approve
+Rejected/ → move here to reject
